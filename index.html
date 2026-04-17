@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incremental Design: Step 2</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #1a1a1a;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .card-container {
+            width: 750px; /* Slightly wider to accommodate the text descriptions */
+            height: 450px;
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+        }
+
+        /* --- GREEN HEADER SECTION --- */
+        .header {
+            height: 120px;
+            background-color: green;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 0 40px;
+            color: white;
+            text-align: center;
+        }
+
+        .header h1 { margin: 0; font-size: 2rem; text-transform: uppercase; letter-spacing: 2px; }
+        .header p { margin: 5px 0 0; font-size: 0.9rem; opacity: 0.9; line-height: 1.4; }
+
+        .content-area {
+            flex: 1;
+            display: flex;
+        }
+
+        /* --- RED SECTION: BUTTONS & DESCRIPTIONS --- */
+        .left-section {
+            flex: 1.2; /* Give the buttons a bit more room */
+            background-color: red;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-row {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: white;
+        }
+
+        .circle-link {
+            width: 35px;
+            height: 35px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 12px;
+            flex-shrink: 0;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .circle-link:hover { transform: scale(1.1); }
+
+        .lorem-text { font-size: 0.75rem; line-height: 1.2; opacity: 0.9; }
+
+        /* --- BLUE SECTION: CONTACT & RESUME --- */
+        .right-section {
+            flex: 0.8;
+            background-color: blue;
+            padding: 25px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .right-section h2 { 
+            font-size: 1.2rem; 
+            text-transform: uppercase; 
+            margin-top: 0; 
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+        }
+
+        .contact-list {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0;
+            font-size: 0.85rem;
+        }
+
+        .contact-list li { margin-bottom: 8px; }
+
+        .resume-desc { font-size: 0.8rem; font-style: italic; margin-bottom: auto; }
+
+        .download-btn {
+            background-color: white;
+            color: blue;
+            border: none;
+            padding: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .download-btn:hover { background-color: #f0f0f0; }
+
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        <header class="header">
+            <h1>David Fraser</h1>
+            <p>Consistency in learning and improving my craft/s & meeting /working with people!</p>
+        </header>
+
+        <div class="content-area">
+            <div class="left-section">
+                <div class="link-row">
+                    <div class="circle-link">🔗</div>
+                    <span class="lorem-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span>
+                </div>
+                <div class="link-row">
+                    <div class="circle-link">🔗</div>
+                    <span class="lorem-text">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</span>
+                </div>
+                <div class="link-row">
+                    <div class="circle-link">🔗</div>
+                    <span class="lorem-text">Ut enim ad minim veniam, quis nostrud exercitation ullamco.</span>
+                </div>
+                <div class="link-row">
+                    <div class="circle-link">🔗</div>
+                    <span class="lorem-text">Duis aute irure dolor in reprehenderit in voluptate velit esse.</span>
+                </div>
+                <div class="link-row">
+                    <div class="circle-link">🔗</div>
+                    <span class="lorem-text">Excepteur sint occaecat cupidatat non proident, sunt in culpa.</span>
+                </div>
+            </div>
+
+            <div class="right-section">
+                <h2>Contact Info</h2>
+                <ul class="contact-list">
+                    <li><strong>Email:</strong> blank@gmail.com</li>
+                </ul>
+                <p class="resume-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+                <button class="download-btn">Download Resume</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
